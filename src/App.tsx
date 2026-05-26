@@ -9,7 +9,7 @@ import  FileList  from '../components/FileList'
 import './App.css'
 
 
-// --- Componentes Reutilizables y Utilitarios ---
+// --- Compnentes Reutilizables y Utilitarios ---
 
 // Componente para el ícono de carga
 
